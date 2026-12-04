@@ -11,8 +11,61 @@
 <meta property="og:url" content="https://kapildevstudio.github.io/"/>
 <meta property="og:image" content="https://kapildevstudio.github.io/profile.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Kapil Dev Studio"/>
+<meta name="twitter:description" content="Indie mobile game studio creating fun, accessible, and energetic game experiences."/>
+<meta name="twitter:image" content="https://kapildevstudio.github.io/profile.png"/>
 <link rel="canonical" href="https://kapildevstudio.github.io/"/>
-<link rel="icon" type="image/png" href="profile.png"/>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Kapil Dev Studio",
+    "url": "https://kapildevstudio.github.io/",
+    "logo": "https://kapildevstudio.github.io/profile.png",
+    "email": "studio.kapildev@gmail.com",
+    "description": "Independent mobile game studio creating fun, fast and colourful games for Android.",
+    "sameAs": [
+      "https://www.youtube.com/channel/UCT54etNlAY7TyvS7JIny-Xg",
+      "https://play.google.com/store/apps/dev?id=4738669634724986386"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "SNAKE - Egg Hunter",
+    "url": "https://play.google.com/store/apps/details?id=com.kapil.snakeegg",
+    "image": "https://kapildevstudio.github.io/profile.png",
+    "description": "A classic neon snake game: hunt eggs, grow fast and beat your high score offline.",
+    "genre": [
+      "Arcade",
+      "Casual"
+    ],
+    "gamePlatform": "Android",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Android",
+    "author": {
+      "@type": "Organization",
+      "name": "Kapil Dev Studio"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "trailer": {
+      "@type": "VideoObject",
+      "name": "Snake - The Egg Hunter | Fun Snake Game Gameplay",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/lLHgWQzo1nY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lLHgWQzo1nY/hqdefault.jpg",
+      "uploadDate": "2026-05-30",
+      "description": "Gameplay trailer for SNAKE - Egg Hunter by Kapil Dev Studio."
+    }
+  }
+]
+</script>
 <title>Kapil Dev Studio | Mobile Game Studio</title>
 <style>
   :root {
@@ -398,13 +451,29 @@
       border-radius: 24px;
     }
   }
+  .video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 18px;
+    background: #000;
+  }
+  .video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
 </style>
 </head>
 <body>
   <div class="page">
     <header class="topbar">
       <a class="brand" href="#top">
-        <img src="profile.png" alt="Kapil Dev Studio game profile"/>
+        <img src="profile-96.webp" width="96" height="96" alt="Kapil Dev Studio logo"/>
         <div>
           <small>Game Studio</small>
           <strong>Kapil Dev Studio</strong>
@@ -413,6 +482,7 @@
       <nav class="nav" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#games">Games</a>
+        <a href="#watch">Watch</a>
         <a href="#support">Support</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -441,7 +511,7 @@
         </div>
 
         <div class="hero-card">
-          <img src="profile.png" alt="Kapil Dev Studio gaming profile art"/>
+          <img src="profile-800.webp" width="800" height="800" alt="Kapil Dev Studio logo with game controller and rocket"/>
         </div>
       </section>
 
@@ -449,7 +519,7 @@
         <div class="section-heading">
           <h2>A playful studio identity with a strong game-first feel.</h2>
           <p>
-            This site now reflects Kapil Dev Studio as a game profile and public-facing studio page, not just a technical support page.
+            Kapil Dev Studio is an independent game studio that creates bold, playful and slightly crazy mobile games designed to be enjoyed in a single tap.
           </p>
         </div>
 
@@ -483,7 +553,7 @@
           <p>
             "Kapil Dev Studio is about building fun mobile games with character, energy, and a clear player-first mindset."
           </p>
-          <small>Studio Positioning</small>
+          <small>Kapil, Founder of Kapil Dev Studio</small>
         </div>
       </section>
 
@@ -510,11 +580,32 @@
         </article>
       </section>
 
+      <section class="section" id="watch">
+        <div class="section-heading">
+          <h2>Watch the gameplay</h2>
+          <p>
+            See SNAKE - Egg Hunter in action, and follow the studio on YouTube for gameplay, new releases and behind-the-scenes development.
+          </p>
+        </div>
+
+        <article class="game-card">
+          <span class="label">Official Trailer</span>
+          <strong>Snake - The Egg Hunter | Gameplay</strong>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/lLHgWQzo1nY" title="SNAKE - Egg Hunter gameplay trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="game-actions">
+            <a class="button" href="https://www.youtube.com/channel/UCT54etNlAY7TyvS7JIny-Xg" target="_blank" rel="noopener noreferrer">Subscribe on YouTube</a>
+            <a class="button-secondary" href="https://play.google.com/store/apps/dev?id=4738669634724986386" target="_blank" rel="noopener noreferrer">All Games on Google Play</a>
+          </div>
+        </article>
+      </section>
+
       <section class="section" id="support">
         <div class="section-heading">
           <h2>Support and contact</h2>
           <p>
-            Visitors should be able to discover the studio and still find the support and legal pages they need without friction.
+            Players can reach the studio directly for support, feedback and collaboration, and can find privacy and account information below.
           </p>
         </div>
 
@@ -550,7 +641,9 @@
       <div>&copy; 2026 Kapil Dev Studio. Indie mobile game studio.</div>
       <nav aria-label="Footer">
         <a href="#about">About</a>
-        <a href="#games">Game</a>
+        <a href="#games">Games</a>
+        <a href="https://www.youtube.com/channel/UCT54etNlAY7TyvS7JIny-Xg" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://play.google.com/store/apps/dev?id=4738669634724986386" target="_blank" rel="noopener noreferrer">Google Play</a>
         <a href="privacy-policy.html">Privacy</a>
         <a href="delete-account.html">Deletion</a>
         <a href="contact.html">Contact</a>

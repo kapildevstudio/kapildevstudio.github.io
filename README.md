@@ -1,54 +1,34 @@
 # Kapil Dev Studio
 
-Kapil Dev Studio is an independent digital studio brand focused on building practical products with a code-first mindset.
+Kapil Dev Studio is an independent mobile game studio that creates bold, playful and slightly crazy games for Android players.
 
-The current public website introduces the studio, presents its visual identity, and provides support, privacy, and account-deletion information for the studio's published mobile app:
+This repository contains the source of the studio website, published with GitHub Pages at https://kapildevstudio.github.io/. The website introduces the studio, showcases its games and gameplay videos, and provides the support, privacy and account-deletion pages required for the studio's published apps.
 
-- `SNAKE - Egg Hunter`
+## Games
 
-## Brand Direction
+- **SNAKE - Egg Hunter**: a classic neon snake game. Hunt eggs, grow fast and beat your high score offline. [Google Play](https://play.google.com/store/apps/details?id=com.kapil.snakeegg)
 
-Kapil Dev Studio is positioned around a simple builder philosophy:
+## Follow the Studio
 
-- Code
-- Build
-- Ship
-
-The broader brand direction supports:
-
-- Mobile games
-- Developer-led projects
-- Product experiments
-- Tutorials and real-world technical work
+- Website: https://kapildevstudio.github.io/
+- YouTube: https://www.youtube.com/channel/UCT54etNlAY7TyvS7JIny-Xg
+- Google Play developer page: https://play.google.com/store/apps/dev?id=4738669634724986386
+- Email: studio.kapildev@gmail.com
 
 ## Website Pages
 
-The site currently includes:
+- `index.html`: studio home page with the featured game and gameplay trailer
+- `contact.html`: support and enquiries
+- `privacy-policy.html`: privacy policy for SNAKE - Egg Hunter
+- `delete-account.html`: account and data deletion guidance
+- `404.html`: page-not-found page
+- `robots.txt` and `sitemap.xml`: search engine crawl files
 
-- `index.html` - studio homepage
-- `contact.html` - support and inquiries
-- `privacy-policy.html` - privacy details for `SNAKE - Egg Hunter`
-- `delete-account.html` - account and local-data deletion guidance
+## Brand Assets
 
-## Public Contact
-
-- Website: `https://kapildevstudio.github.io/`
-- Email: `studio.kapildev@gmail.com`
-
-## Featured App
-
-`SNAKE - Egg Hunter` is the current featured release under the Kapil Dev Studio banner. The app support and legal pages are part of this repository so the public site can serve both studio branding and required app information.
-
-## Assets
-
-Included visual assets:
-
-- `devkapilstudio_banner.png`
-- `devkapilstudio_watermark.png`
-- `profile.png`
-
-## Notes
-
-This project currently exists as a static website folder. If you want to publish updates, the files in this folder need to be copied into the GitHub Pages repository that serves `kapildevstudio.github.io`.
+- `profile.png`: master studio logo (1024 x 1024), also used for social previews
+- `profile-800.webp`, `profile-96.webp`: compressed logo versions used on the website
+- `favicon-32.png`, `apple-touch-icon.png`: browser and home-screen icons
+- `devkapilstudio_banner.png`, `devkapilstudio_watermark.png`: earlier YouTube artwork, due to be replaced with game-studio artwork based on the master logo
 
 &copy; Kapil Dev Studio
