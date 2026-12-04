@@ -29,6 +29,7 @@ This repository contains the source of the studio website, published with GitHub
 - `profile.png`: master studio logo (1024 x 1024), also used for social previews
 - `profile-800.webp`, `profile-96.webp`: compressed logo versions used on the website
 - `favicon-32.png`, `apple-touch-icon.png`: browser and home-screen icons
-- `devkapilstudio_banner.png`, `devkapilstudio_watermark.png`: earlier YouTube artwork, due to be replaced with game-studio artwork based on the master logo
+- `youtube-banner.jpg`: YouTube channel banner (2560 x 1440) based on the master logo
+- `youtube-watermark.png`: YouTube video watermark based on the master logo
 
 &copy; Kapil Dev Studio
